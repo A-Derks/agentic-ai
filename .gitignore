@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.idea/
+.DS_Store
+
+# Hugging Face model and dataset caches (re-downloaded automatically)
+**/deployment/models/
+Homework/datasets/
+
+# Fine-tuning checkpoints (large binaries)
+Homework/*_peft/
+*.safetensors
+*.bin
+*.pt
+*.pth
